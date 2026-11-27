@@ -1,0 +1,77 @@
+$begin 'DesignData'
+	Version=242
+	$begin 'PartsInfo'
+		Part(43, true, 'Box1', true, 'Taconic TLT (tm)', 6, 44, 46, 47, 48, 45, 49, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 0, 128, 192, false)
+		Part(187, false, 'Rectangle5', true, 'vacuum', 1, 197, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 255, 128, 0, false)
+		Part(410, false, 'Rectangle11', true, 'vacuum', 1, 420, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 255, 128, 0, false)
+		Part(445, false, 'Rectangle12', true, 'vacuum', 1, 455, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(457, false, 'Rectangle13', true, 'vacuum', 1, 467, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+		Part(470, true, 'Box2', true, 'vacuum', 6, 472, 475, 474, 473, 471, 476, true, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, false, false, -1, 143, 175, 143, false)
+	$end 'PartsInfo'
+	$begin 'FacesInfo'
+		Face(44, 43, 0.0004, 80, true, 0, 0, 1, 0, 0, 1, 4, 0.01, -0.01, 0.001, 0.01, 0.01, 0.001, -0.01, 0.01, 0.001, -0.01, -0.01, 0.001)
+		Face(45, 43, 0.0004, 80, true, 0, 0, 0, -0, -0, -1, 4, 0.01, -0.01, 0, -0.01, -0.01, 0, -0.01, 0.01, 0, 0.01, 0.01, 0)
+		Face(46, 43, 2e-05, 42, true, 0, -10, 0.5, -0, -1, -0, 4, 0.01, -0.01, 0.001, -0.01, -0.01, 0.001, -0.01, -0.01, 0, 0.01, -0.01, 0)
+		Face(47, 43, 2e-05, 42, true, -10, 0, 0.5, -1, -0, -0, 4, -0.01, -0.01, 0.001, -0.01, 0.01, 0.001, -0.01, 0.01, 0, -0.01, -0.01, 0)
+		Face(48, 43, 2e-05, 42, true, 0, 10, 0.5, 0, 1, 0, 4, -0.01, 0.01, 0.001, 0.01, 0.01, 0.001, 0.01, 0.01, 0, -0.01, 0.01, 0)
+		Face(49, 43, 2e-05, 42, true, 10, 0, 0.5, 1, 0, 0, 4, 0.01, 0.01, 0, 0.01, 0.01, 0.001, 0.01, -0.01, 0.001, 0.01, -0.01, 0)
+		Face(197, 187, 0.00016973, 126.8, true, 0, -1.07727, 1, -0, 0, 1, 20, -0.00315, -0.0074, 0.001, -0.00315, 0.0056, 0.001, -0.00095, 0.0056, 0.001, -0.00095, 0.0006, 0.001, -0.00035, 0.0006, 0.001, -0.00035, 0.0062, 0.001, -0.00835, 0.0062, 0.001, -0.00835, -0.0053, 0.001, -0.01, -0.0053, 0.001, -0.01, -0.008, 0.001, 0.01, -0.008, 0.001, 0.01, -0.0053, 0.001, 0.00835, -0.0053, 0.001, 0.00835, 0.0062, 0.001, 0.00035, 0.0062, 0.001, 0.00035, 0.0006, 0.001, 0.00095, 0.0006, 0.001, 0.00095, 0.0056, 0.001, 0.00315, 0.0056, 0.001, 0.00315, -0.0074, 0.001)
+		Face(420, 410, 0.0004, 80, true, 0, 0, 0, 0, 0, -1, 4, -0.01, 0.01, 0, 0.01, 0.01, 0, 0.01, -0.01, 0, -0.01, -0.01, 0)
+		Face(455, 445, 4e-05, 26, true, 10, -6.5, 2, 1, -6.12323e-17, -1.60812e-16, 4, 0.01, -0.009, -0.002, 0.01, -0.004, -0.002, 0.01, -0.004, 0.006, 0.01, -0.009, 0.006)
+		Face(467, 457, 4e-05, 26, true, -10, -6.5, 2, 1, -6.12323e-17, -1.60812e-16, 4, -0.01, -0.009, -0.002, -0.01, -0.004, -0.002, -0.01, -0.004, 0.006, -0.01, -0.009, 0.006)
+		Face(471, 470, 0.0004, 80, true, 0, 0, 20, -0, -0, 1, 4, 0.01, 0.01, 0.02, -0.01, 0.01, 0.02, -0.01, -0.01, 0.02, 0.01, -0.01, 0.02)
+		Face(472, 470, 0.0004, 80, true, 0, 0, -31, 0, 0, -1, 4, 0.01, 0.01, -0.031, 0.01, -0.01, -0.031, -0.01, -0.01, -0.031, -0.01, 0.01, -0.031)
+		Face(473, 470, 0.00102, 142, true, 0, -10, -5.5, 0, -1, 0, 4, -0.01, -0.01, -0.031, 0.01, -0.01, -0.031, 0.01, -0.01, 0.02, -0.01, -0.01, 0.02)
+		Face(474, 470, 0.00102, 142, true, -10, 0, -5.5, -1, -0, -0, 4, -0.01, 0.01, -0.031, -0.01, -0.01, -0.031, -0.01, -0.01, 0.02, -0.01, 0.01, 0.02)
+		Face(475, 470, 0.00102, 142, true, 0, 10, -5.5, -0, 1, -0, 4, 0.01, 0.01, -0.031, -0.01, 0.01, -0.031, -0.01, 0.01, 0.02, 0.01, 0.01, 0.02)
+		Face(476, 470, 0.00102, 142, true, 10, 0, -5.5, 1, 0, 0, 4, 0.01, -0.01, 0.02, 0.01, -0.01, -0.031, 0.01, 0.01, -0.031, 0.01, 0.01, 0.02)
+	$end 'FacesInfo'
+	$begin 'PartAddtionalPiecesInfo'
+		$begin 'Bodies'
+		$end 'Bodies'
+		$begin 'Faces'
+		$end 'Faces'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'DesignGeometryInfo'
+		ModelUnit='mm'
+		ModelerType=2
+		MinDimensionInModelUnits=1e-06
+		MaxDimensionInModelUnits=10000
+		GlobalCSID=1
+		RegionID=-1
+		PreprocessForwardIdStart=497
+		PreprocessForwardIdEnd=497
+		PreprocessBackwardIdStart=2147483647
+		PreprocessBackwardIdEnd=2147483647
+	$end 'DesignGeometryInfo'
+	$begin 'Point3DDefinitionInfo'
+	$end 'Point3DDefinitionInfo'
+	$begin 'Plane3DDefinitionInfo'
+		Plane(-4, 'Global:XY', 1, -1, true, 121, 0, 0, 0, 0, 0, 1)
+		Plane(-3, 'Global:YZ', 1, -1, true, 6881387, 0, 0, 0, 1, 0, 0)
+		Plane(-2, 'Global:XZ', 1, -1, true, 6881387, 0, 0, 0, 0, 1, 0)
+	$end 'Plane3DDefinitionInfo'
+	$begin 'CoordinateSystemInfo'
+		CoordinateSystem(1, 'Global', -1, false, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+	$end 'CoordinateSystemInfo'
+	$begin 'ComponentDefinitionInfo'
+	$end 'ComponentDefinitionInfo'
+	$begin 'ComponentInstanceInfo'
+	$end 'ComponentInstanceInfo'
+	$begin 'GeometryEntityListOperationInfo'
+		$begin 'EntityList'
+			ID=2
+			Name='AllObjects'
+			$begin 'GeometryEntityListParameters'
+				EntityType='Object'
+				EntityList(43, 187, 410, 445, 457, 470)
+			$end 'GeometryEntityListParameters'
+		$end 'EntityList'
+	$end 'GeometryEntityListOperationInfo'
+	$begin 'MaterialManager'
+		$begin 'ProjectMaterials'
+		$end 'ProjectMaterials'
+		$begin 'InternalPrivateMaterials'
+		$end 'InternalPrivateMaterials'
+	$end 'MaterialManager'
+$end 'DesignData'

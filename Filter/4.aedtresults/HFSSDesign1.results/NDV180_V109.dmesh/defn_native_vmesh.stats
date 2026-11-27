@@ -1,0 +1,8 @@
+           |     Num Tets | Min edge length | Max edge length | RMS edge length |     Min tet vol |     Max tet vol |    Mean tet vol |  Std Devn (vol)
+         6 |          170 |            1.26 |         20.9604 |          7.0257 |      0.00672042 |         1.02428 |        0.117986 |        0.163678
+       544 |          227 |         3.73376 |         25.2221 |         12.2281 |         0.02325 |         311.511 |         16.6978 |         40.9277
+         0 |          278 |         1.17894 |         25.9159 |         14.9521 |      0.00822519 |         128.074 |         8.40678 |         22.1012
+NumTotalTets 675
+NumBkTets 278
+User_Units mm
+mesh_fileset_version 2

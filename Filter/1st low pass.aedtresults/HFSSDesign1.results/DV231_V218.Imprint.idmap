@@ -1,0 +1,17 @@
+$begin 'imprintInfo'
+	FileVersion='2025R1'
+	$begin 'imprintIDMap'
+	$end 'imprintIDMap'
+	$begin 'PartsInfo'
+		Part(43, 'Box1', -1, 6, 44, 46, 47, 48, 45, 49)
+		Part(187, 'Rectangle5', -1, 1, 197)
+		Part(410, 'Rectangle11', -1, 1, 420)
+		Part(445, 'Rectangle12', -1, 1, 455)
+		Part(457, 'Rectangle13', -1, 1, 467)
+		Part(470, 'Box2', -1, 6, 472, 475, 474, 473, 471, 476)
+	$end 'PartsInfo'
+	$begin 'PartAddtionalPiecesInfo'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'faceImprintInfo'
+	$end 'faceImprintInfo'
+$end 'imprintInfo'

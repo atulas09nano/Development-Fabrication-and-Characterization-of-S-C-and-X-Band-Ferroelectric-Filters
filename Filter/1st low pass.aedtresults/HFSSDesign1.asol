@@ -1,0 +1,250 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000010, day=000000000014, hour=000000000013, min=000000000025, sec=000000000059)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000010527, lin=000000000228, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock5'
+	SimSetupID=228
+	SimSetupName='Setup1'
+	VersionID=0
+	$begin 'EmConvergenceData'
+		EmConv(VID=231, Ver=0, EmConv='DV231_S228_V0.EMConvData')
+	$end 'EmConvergenceData'
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		M(VID=231, Ver=0, Dir='DV231_S228_V0.cmesh/')
+	$end 'CurrMeshes'
+	MeshAssemVersionID=0
+	$begin 'NextAssemVersionID'
+		NextUniqueID=1
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'CurrentMeshG3DErrorDir'
+		ME(VID=231, Ver=0, Dir='DV231_S228_V218.g3derr/')
+	$end 'CurrentMeshG3DErrorDir'
+	$begin 'ADP'
+		$begin 'SubData'
+			ID=6
+			ADP(VID=231, Ver=0, Dir='DV231_S228_ADP6_V0.sd/')
+		$end 'SubData'
+	$end 'ADP'
+	$begin 'SU'
+		$begin 'SubData'
+			ID=1
+			SU(VID=231, Ver=0, File='DV231_S228_SD1_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			SU(VID=231, Ver=0, File='DV231_S228_SD2_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			SU(VID=231, Ver=0, File='DV231_S228_SD3_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=4
+			SU(VID=231, Ver=0, File='DV231_S228_SD4_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=5
+			SU(VID=231, Ver=0, File='DV231_S228_SD5_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=6
+			SU(VID=231, Ver=0, File='DV231_S228_SD6_V0.su')
+		$end 'SubData'
+	$end 'SU'
+	$begin 'WaveAdapt'
+		WA(VID=231, Ver=0, A=1)
+	$end 'WaveAdapt'
+	$begin 'LastPassNumbers'
+		LP(VID=231, Ver=0, P=6)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=231, Ver=0, File='DV231_S228_V0.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=231, Ver=0, Dir='DV231_S228_MI0_V0.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock5'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=228, Instance=\'SetupDefinition\', Solution=-1, VersionID=0)'='SolutionBlock5'
+	'SolutionKey(SimSetup=228, Instance=\'SolutionDefinition\', Solution=229, VersionID=0)'='SolutionBlock2'
+	'SolutionKey(SimSetup=228, Instance=\'SolutionDefinition\', Solution=230, VersionID=0)'='SolutionBlock3'
+	'SolutionKey(SimSetup=228, Instance=\'SolutionDefinition\', Solution=234, VersionID=0)'='SolutionBlock4'
+$end 'BlockMapName'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='HFSSDesign1'
+	VersionID=218
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=319
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='H=\'1mm\' L=\'20mm\' W=\'20mm\'', ID=231)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		M(VID=231, Ver=218, Dir='DV231_V218.imesh/')
+	$end 'InitialMeshes'
+	MeshAssemVersionID=186
+	$begin 'NextAssemVersionID'
+		NextUniqueID=187
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MeshImprintMap'
+		MI(VID=231, Ver=218, MI='DV231_V218.Imprint.idmap')
+	$end 'MeshImprintMap'
+	$begin 'DefinitionMeshes'
+		$begin 'DefMeshes_Comp-1'
+			DefinitionID=-1
+			VersionID=0
+			VIDMap('H=\'1mm\' L=\'20mm\' W=\'20mm\'', 290)
+			DM(VID=290, Ver=0, Dir='NDV290_V0.dmesh/')
+		$end 'DefMeshes_Comp-1'
+	$end 'DefinitionMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=231, Ver=218, Dir='DV231_MI0_V218.sd/')
+		$end 'SubData'
+	$end 'MI'
+	VersionID2=0
+$end 'SolutionBlock1'
+$begin 'SolutionBlock3'
+	SolutionName='LastAdaptive'
+	SolutionID=230
+	V=0
+	$begin 'States'
+		F(VID=231, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(1800000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=231, Ver=0, File='DV231_SOL230_M0_V0.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'Fields'
+		IDDblMap(295, 1800000000)
+		$begin 'DataMap'
+			VID=231
+			Ver=0
+			F(DblID=295, Dir='DV231_S230_V0_F295/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock3'
+$begin 'SolutionBlock2'
+	SolutionName='AdaptivePass'
+	SolutionID=229
+	V=0
+	$begin 'States'
+		F(VID=231, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(1800000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=1
+			M(VID=231, Ver=0, File='DV231_SOL229_M1_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			M(VID=231, Ver=0, File='DV231_SOL229_M2_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			M(VID=231, Ver=0, File='DV231_SOL229_M3_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=4
+			M(VID=231, Ver=0, File='DV231_SOL229_M4_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=5
+			M(VID=231, Ver=0, File='DV231_SOL229_M5_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=6
+			M(VID=231, Ver=0, File='DV231_SOL229_M6_V0.sd')
+		$end 'SubData'
+	$end 'M'
+$end 'SolutionBlock2'
+$begin 'SolutionBlock4'
+	SolutionName='Sweep'
+	SolutionID=234
+	V=0
+	$begin 'States'
+		F(VID=231, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(100000000, 119750000, 139500000, 159250000, 179000000, 198750000, 218500000, 238250000, 258000000, 277750000, 297500000, 317250000, 337000000, 356750000, 376500000, 396250000, 416000000, 435750000, 455500000, 475250000, 495000000, 514750000, 534500000, 554250000, 574000000, 593750000, 613500000, 633250000, 653000000, 672750000, 692500000, 712250000, 732000000, 751750000, 771500000, 791250000, 811000000, 830750000, 850500000, 870250000, 890000000, 909750000, 929500000, 949250000, 969000000, 988750000, 1008500000, 1028250000, 1048000000, 1067750000, 1087500000, 1107250000, 1127000000, 1146750000, 1166500000, 1186250000, 1206000000, 1225750000, 1245500000, 1265250000, 1285000000, 1304750000, 1324500000, 1344250000, 1364000000, 1383750000, 1403500000, 1423250000, 1443000000, 1462750000, 1482500000, 1502250000, 1522000000, 1541750000, 1561500000, 1581250000, 1601000000, 1620750000, 1640500000, 1660250000, 1680000000, 1699750000, 1719500000, 1739250000, 1759000000, 1778750000, 1798500000, 1818250000, 1838000000, 1857750000, 1877500000, 1897250000, 1917000000, 1936750000, 1956500000, 1976250000, 1996000000, 2015750000, 2035500000, 2055250000, 2075000000, 2094750000, 2114500000, 2134250000, 2154000000, 2173750000, 2193500000, 2213250000, 2233000000, 2252750000, 2272500000, 2292250000, 2312000000, 2331750000, 2351500000, 2371250000, 2391000000, 2410750000, 2430500000, 2450250000, 2470000000, 2489750000, 2509500000, 2529250000, 2549000000, 2568750000, 2588500000, 2608250000, 2628000000, 2647750000, 2667500000, 2687250000, 2707000000, 2726750000, 2746500000, 2766250000, 2786000000, 2805750000, 2825500000, 2845250000, 2865000000, 2884750000, 2904500000, 2924250000, 2944000000, 2963750000, 2983500000, 3003250000, 3023000000, 3042750000, 3062500000, 3082250000, 3102000000, 3121750000, 3141500000, 3161250000, 3181000000, 3200750000, 3220500000, 3240250000, 3260000000, 3279750000, 3299500000, 3319250000, 3339000000, 3358750000, 3378500000, 3398250000, 3418000000, 3437750000, 3457500000, 3477250000, 3497000000, 3516750000, 3536500000, 3556250000, 3576000000, 3595750000, 3615500000, 3635250000, 3655000000, 3674750000, 3694500000, 3714250000, 3734000000, 3753750000, 3773500000, 3793250000, 3813000000, 3832750000, 3852500000, 3872250000, 3892000000, 3911750000, 3931500000, 3951250000, 3971000000, 3990750000, 4010500000, 4030250000, 4050000000, 4069750000, 4089500000, 4109250000, 4129000000, 4148750000, 4168500000, 4188250000, 4208000000, 4227750000, 4247500000, 4267250000, 4287000000, 4306750000, 4326500000, 4346250000, 4366000000, 4385750000, 4405500000, 4425250000, 4445000000, 4464750000, 4484500000, 4504250000, 4524000000, 4543750000, 4563500000, 4583250000, 4603000000, 4622750000, 4642500000, 4662250000, 4682000000, 4701750000, 4721500000, 4741250000, 4761000000, 4780750000, 4800500000, 4820250000, 4840000000, 4859750000, 4879500000, 4899250000, 4919000000, 4938750000, 4958500000, 4978250000, 4998000000, 5017750000, 5037500000, 5057250000, 5077000000, 5096750000, 5116500000, 5136250000, 5156000000, 5175750000, 5195500000, 5215250000, 5235000000, 5254750000, 5274500000, 5294250000, 5314000000, 5333750000, 5353500000, 5373250000, 5393000000, 5412750000, 5432500000, 5452250000, 5472000000, 5491750000, 5511500000, 5531250000, 5551000000, 5570750000, 5590500000, 5610250000, 5630000000, 5649750000, 5669500000, 5689250000, 5709000000, 5728750000, 5748500000, 5768250000, 5788000000, 5807750000, 5827500000, 5847250000, 5867000000, 5886750000, 5906500000, 5926250000, 5946000000, 5965750000, 5985500000, 6005250000, 6025000000, 6044750000, 6064500000, 6084250000, 6104000000, 6123750000, 6143500000, 6163250000, 6183000000, 6202750000, 6222500000, 6242250000, 6262000000, 6281750000, 6301500000, 6321250000, 6341000000, 6360750000, 6380500000, 6400250000, 6420000000, 6439750000, 6459500000, 6479250000, 6499000000, 6518750000, 6538500000, 6558250000, 6578000000, 6597750000, 6617500000, 6637250000, 6657000000, 6676750000, 6696500000, 6716250000, 6736000000, 6755750000, 6775500000, 6795250000, 6815000000, 6834750000, 6854500000, 6874250000, 6894000000, 6913750000, 6933500000, 6953250000, 6973000000, 6992750000, 7012500000, 7032250000, 7052000000, 7071750000, 7091500000, 7111250000, 7131000000, 7150750000, 7170500000, 7190250000, 7210000000, 7229750000, 7249500000, 7269250000, 7289000000, 7308750000, 7328500000, 7348250000, 7368000000, 7387750000, 7407500000, 7427250000, 7447000000, 7466750000, 7486500000, 7506250000, 7526000000, 7545750000, 7565500000, 7585250000, 7605000000, 7624750000, 7644500000, 7664250000, 7684000000, 7703750000, 7723500000, 7743250000, 7763000000, 7782750000, 7802500000, 7822250000, 7842000000, 7861750000, 7881500000, 7901250000, 7921000000, 7940750000, 7960500000, 7980250000, 8000000000)
+		SolutionType=4
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=231, Ver=0, File='DV231_SOL234_M0_V0.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'Fields'
+		IDDblMap(315, 4050000000)
+		$begin 'DataMap'
+			VID=231
+			Ver=0
+			F(DblID=315, Dir='DV231_S234_V0_F315/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock4'
+$begin '$index$'
+	$begin '$index$'
+		BlockMapName(pos=2014, lin=70, lvl=0)
+		SolutionBlock2(pos=4161, lin=150, lvl=0)
+		SolutionBlock3(pos=3509, lin=117, lvl=0)
+		SolutionBlock4(pos=5129, lin=195, lvl=0)
+		SolutionBlock5(pos=370, lin=1, lvl=0)
+		SolutionBlock1(pos=2505, lin=77, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=10527, lin=228, lvl=0)
+	$end '$index$'
+$end '$index$'
+                                                  

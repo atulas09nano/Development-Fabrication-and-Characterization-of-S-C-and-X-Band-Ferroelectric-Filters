@@ -1,0 +1,92 @@
+$begin 'InterrogationCache'
+	Version=1
+	$begin 'ValidationStatus'
+		$begin 'Options'
+			EntityCheckLevel='Strict'
+			IgnoreUnclassifiedObjects=false
+			SkipIntersectionChecks=false
+		$end 'Options'
+		Status=true
+	$end 'ValidationStatus'
+	$begin 'BodyCaches'
+		$begin '6'
+			$begin 'CheckStatus'
+				CheckLevel=20
+				Status=true
+			$end 'CheckStatus'
+			$begin 'BoundingBox'
+				Low[3: -10.48, -3.7675000000000001, 0]
+				High[3: 10.48, 3.7675000000000001, 0.127]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '6'
+		$begin '464'
+			$begin 'CheckStatus'
+				CheckLevel=20
+				Status=true
+			$end 'CheckStatus'
+			$begin 'BoundingBox'
+				Low[3: -10.48, -2.7675000000000001, 0.127]
+				High[3: 10.48, 2.7675000000000001, 0.127]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '464'
+		$begin '496'
+			$begin 'CheckStatus'
+				CheckLevel=20
+				Status=true
+			$end 'CheckStatus'
+			$begin 'Properties'
+				Volume='0'
+				Area='157.93359999999998'
+				Valid=true
+			$end 'Properties'
+			$begin 'BoundingBox'
+				Low[3: -10.48, -3.7675000000000001, 0]
+				High[3: 10.48, 3.7675000000000001, 0]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '496'
+		$begin '508'
+			$begin 'CheckStatus'
+				CheckLevel=20
+				Status=true
+			$end 'CheckStatus'
+			$begin 'BoundingBox'
+				Low[3: 10.48, -2.75, -0.29249999999999921]
+				High[3: 10.48, 1.0500000000000005, 0.4060000000000008]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '508'
+		$begin '532'
+			$begin 'CheckStatus'
+				CheckLevel=20
+				Status=true
+			$end 'CheckStatus'
+			$begin 'BoundingBox'
+				Low[3: -10.48, -2.75, -0.29249999999999921]
+				High[3: -10.48, 1.0499999999999998, 0.4060000000000008]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '532'
+		$begin '544'
+			$begin 'CheckStatus'
+				CheckLevel=20
+				Status=true
+			$end 'CheckStatus'
+			$begin 'BoundingBox'
+				Low[3: -10.48, -3.7675000000000001, -12.126999999999999]
+				High[3: 10.48, 3.7675000000000001, 12]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '544'
+	$end 'BodyCaches'
+	$begin 'IntersectionCaches'
+	$end 'IntersectionCaches'
+$end 'InterrogationCache'

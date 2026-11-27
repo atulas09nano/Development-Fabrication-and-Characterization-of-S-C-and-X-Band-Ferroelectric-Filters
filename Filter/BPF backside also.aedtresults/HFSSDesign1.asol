@@ -1,0 +1,104 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000010, day=000000000017, hour=000000000011, min=000000000057, sec=000000000022)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000002309, lin=000000000084, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='HFSSDesign1'
+	VersionID=1218
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=1278
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='l=\'8mm\' w=\'30mm\'', ID=292)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	MeshAssemVersionID=374
+	$begin 'NextAssemVersionID'
+		NextUniqueID=375
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'MI'
+	$end 'MI'
+	VersionID2=1219
+$end 'SolutionBlock1'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=824, Instance=\'SetupDefinition\', Solution=-1, VersionID=1218)'='SolutionBlock21'
+	'SolutionKey(SimSetup=824, Instance=\'SolutionDefinition\', Solution=825, VersionID=1220)'='SolutionBlock19'
+	'SolutionKey(SimSetup=824, Instance=\'SolutionDefinition\', Solution=826, VersionID=1220)'='SolutionBlock20'
+$end 'BlockMapName'
+$begin 'SolutionBlock19'
+	SolutionName='AdaptivePass'
+	SolutionID=825
+	V=1220
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(13900000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock19'
+$begin 'SolutionBlock20'
+	SolutionName='LastAdaptive'
+	SolutionID=826
+	V=1220
+	$begin 'States'
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(13900000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+$end 'SolutionBlock20'
+$begin 'SolutionBlock21'
+	SimSetupID=824
+	SimSetupName='Setup1'
+	VersionID=1218
+	IsImported=false
+	IsTable=false
+	SolveSetupID=4
+	MeshAssemVersionID=46
+	$begin 'NextAssemVersionID'
+		NextUniqueID=47
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'ADP'
+	$end 'ADP'
+	$begin 'SU'
+	$end 'SU'
+	$begin 'MI'
+	$end 'MI'
+$end 'SolutionBlock21'
+$begin '$index$'
+	$begin '$index$'
+		SolutionBlock19(pos=1240, lin=29, lvl=0)
+		SolutionBlock20(pos=1602, lin=47, lvl=0)
+		SolutionBlock21(pos=1964, lin=65, lvl=0)
+		SolutionBlock1(pos=370, lin=1, lvl=0)
+		BlockMapName(pos=843, lin=23, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=2309, lin=84, lvl=0)
+	$end '$index$'
+$end '$index$'
