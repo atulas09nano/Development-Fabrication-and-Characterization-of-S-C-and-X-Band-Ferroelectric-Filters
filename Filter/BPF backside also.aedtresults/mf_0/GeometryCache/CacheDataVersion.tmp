@@ -1,7 +1,0 @@
-$begin 'CacheDataVersion'
-	DataVersion=29
-$end 'CacheDataVersion'
-$begin 'VariableValues'
-	w='30mm'
-	l='8mm'
-$end 'VariableValues'

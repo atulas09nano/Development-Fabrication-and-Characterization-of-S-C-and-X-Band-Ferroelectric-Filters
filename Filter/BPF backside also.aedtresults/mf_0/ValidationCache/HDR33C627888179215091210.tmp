@@ -1,7 +1,0 @@
-$begin 'ValidationCache'
-	$begin 'OneValidationResult'
-		Variation='l=\'8mm\' w=\'30mm\''
-		Status=true
-		FileName='VI614D3061617921544813.tmp'
-	$end 'OneValidationResult'
-$end 'ValidationCache'
